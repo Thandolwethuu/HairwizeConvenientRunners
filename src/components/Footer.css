@@ -1,0 +1,30 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 0;
+  background-color: #d0e7ff; /* soft light blue */
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 100;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+}
+
+.footer-btn {
+  background-color: #ffffff; /* white buttons */
+  color: #4da6ff; /* soft blue text */
+  border: 1px solid #4da6ff;
+  padding: 10px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-btn:hover {
+  background-color: #4da6ff; /* blue on hover */
+  color: white;
+  transform: translateY(-2px);
+}

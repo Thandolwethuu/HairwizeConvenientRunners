@@ -1,0 +1,46 @@
+/* Support.css */
+.support-section {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.runners-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+
+.runner-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin: 1rem;
+  width: 220px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.runner-card h3 {
+  margin-bottom: 0.5rem;
+  color: #ff7f50;
+}
+
+.runner-card a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.contact-email {
+  margin-top: 2rem;
+  background-color: #fff3e0;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.contact-email a {
+  color: #d35400;
+  font-weight: bold;
+  text-decoration: none;
+}

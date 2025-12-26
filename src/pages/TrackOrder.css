@@ -1,0 +1,94 @@
+.track-section {
+  padding: 40px 20px;
+  font-family: 'Arial', sans-serif;
+  max-width: 500px;
+  margin: 50px auto; /* Add space from top */
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.need-help-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: #ff7f50;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.need-help-btn:hover {
+  background-color: #e0653b;
+  transform: translateY(-2px);
+}
+
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px; /* Slightly more spacing */
+  color: #333;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.track-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.track-form input {
+  padding: 12px 15px; /* Slightly more padding */
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px; /* Slightly larger for readability */
+  transition: 0.3s;
+}
+
+.track-form input:focus {
+  border-color: #1e90ff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(30, 144, 255, 0.3);
+}
+
+.track-form button {
+  padding: 12px;
+  background-color: #1e90ff;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.track-form button:hover {
+  background-color: #187bcd;
+  transform: translateY(-2px);
+}
+
+.order-status {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.order-status h3 {
+  margin-bottom: 12px;
+  color: #333;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.order-status p {
+  font-weight: 600;
+  font-size: 16px;
+  color: #555;
+}

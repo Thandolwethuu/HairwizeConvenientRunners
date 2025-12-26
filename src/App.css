@@ -1,38 +1,202 @@
-.App {
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e6f2ff; /* very light blue background */
+  scroll-behavior: smooth;
+  color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4da6ff; /* medium light blue */
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #ffe0b3; /* light orange accent */
+}
+
+/* Section Styling */
+.section {
+  padding: 80px 20px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.section:nth-child(even) {
+  background-color: white;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.section:nth-child(odd) {
+  background-color: #e6f2ff; /* very light blue */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Logo link */
+.logo {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  gap: 10px;
+  text-decoration: none; /* REMOVE underline */
+}
+
+.logo:hover {
+  text-decoration: none; /* remove underline on hover */
   color: white;
 }
-
-.App-link {
-  color: #61dafb;
+/* Logo container */
+.logo {
+  display: flex;           /* use flexbox */
+  align-items: center;     /* vertically center image and text */
+  gap: 10px;               /* space between image and text */
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;   /* remove underline */
+  white-space: nowrap;     /* prevent text from wrapping */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.logo:hover {
+  color: white;
+  text-decoration: none;
+}
+
+/* Navigation links */
+.nav-links li a {
+  text-decoration: none; /* REMOVE underline */
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  text-decoration: none; /* remove underline on hover */
+  color: #ffe0b3; /* light orange on hover */
+}
+
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #003366; /* darker blue for headings */
+}
+
+.section p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #ffb366; /* light orange */
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #ffa64d; /* slightly darker orange on hover */
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 2px solid #ffb366;
+  color: #ffb366;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: #ffb366;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Salon Grid */
+.salon-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.salon-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.salon-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    gap: 12px;
   }
-  to {
-    transform: rotate(360deg);
+  .salon-grid {
+    flex-direction: column;
+    align-items: center;
   }
 }
